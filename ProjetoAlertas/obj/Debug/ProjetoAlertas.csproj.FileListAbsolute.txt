@@ -1,0 +1,14 @@
+C:\Users\2024202060034\source\repos\ProjetoAlertas\bin\Debug\ProjetoAlertas.exe.config
+C:\Users\2024202060034\source\repos\ProjetoAlertas\bin\Debug\ProjetoAlertas.exe
+C:\Users\2024202060034\source\repos\ProjetoAlertas\bin\Debug\ProjetoAlertas.pdb
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.csproj.AssemblyReference.cache
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.Form1.resources
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.Properties.Resources.resources
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.csproj.GenerateResource.cache
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.csproj.CoreCompileInputs.cache
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.exe
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.pdb
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.Formularios.FormAlerta.resources
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.Formularios.FormExemploAlerta.resources
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.Formularios.FormExemploAlteracaodeRotulo.resources
+C:\Users\2024202060034\source\repos\ProjetoAlertas\obj\Debug\ProjetoAlertas.Formularios.FormExemploComboBox.resources
